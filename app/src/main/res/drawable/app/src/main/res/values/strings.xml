@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Catalog_of_books_Lab_8</string>
+
+    <string name="name1">Нетерпение сердца</string>
+    <string name="name2">Мастер и Маргарита</string>
+    <string name="name3">Босиком по траве</string>
+    <string name="name4">Книжный вор</string>
+    <string name="name5">Звезды смотрят вниз</string>
+    <string name="name6">Граф Аверин</string>
+    <string name="name7">Морской волк</string>
+    <string name="name8">Собор</string>
+    <string name="name9">Бесы</string>
+    <string name="name10">Между нами горы</string>
+
+    <string name="author1">Стефан Цвейг, 1938</string>
+    <string name="author2">Михаил Булгаков, 1940</string>
+    <string name="author3">Эми Хармон, 2012</string>
+    <string name="author4">Маркус Зусак, 2005</string>
+    <string name="author5">Арчибальд Кронин, 1935</string>
+    <string name="author6">Виктор Дашкевич, 2022</string>
+    <string name="author7">Джек Лондон, 1904</string>
+    <string name="author8">Ирина Измайлова, 2020</string>
+    <string name="author9">Фёдор Достоевский, 1872</string>
+    <string name="author10">Чарльз Мартин, 2010</string>
+
+</resources>
+
